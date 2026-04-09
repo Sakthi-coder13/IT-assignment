@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gushwork Assignment | High-End Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="nav-container">
+            <div class="logo">GUSH<span>WORK</span></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><button id="authTrigger" class="prime-btn">Get Started</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Scale Your Global Operations</h1>
+                <p>Advanced talent solutions for fast-growing companies.</p>
+            </div>
+
+            <div class="carousel-section">
+                <div class="image-container" id="zoomContainer">
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200" id="mainImage" alt="Workspace">
+                    <div id="lens"></div>
+                </div>
+                <div id="zoomResult"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modalOverlay" class="overlay">
+        <div class="modal-card">
+            <button class="modal-close">&times;</button>
+            
+            <div id="loginPanel" class="auth-panel">
+                <h2>Welcome Back</h2>
+                <p class="sub-txt">Enter your details to access dashboard</p>
+                <form id="loginForm">
+                    <div class="input-field">
+                        <input type="email" id="lEmail" placeholder=" " required>
+                        <label>Email Address</label>
+                    </div>
+                    <div class="input-field">
+                        <input type="password" id="lPass" placeholder=" " required>
+                        <label>Password</label>
+                    </div>
+                    <p id="lError" class="error-msg hidden">Invalid login! Account not found.</p>
+                    <button type="submit" class="submit-btn">Login</button>
+                </form>
+                <p class="switch-txt">New here? <span id="toSignup">Create New Account</span></p>
+            </div>
+
+            <div id="signupPanel" class="auth-panel hidden">
+                <h2>Create Account</h2>
+                <p class="sub-txt">Join our elite talent network</p>
+                <form id="signupForm">
+                    <div class="input-field">
+                        <input type="email" id="sEmail" placeholder=" " required>
+                        <label>Email Address</label>
+                    </div>
+                    <div class="input-field">
+                        <input type="password" id="sPass" placeholder=" " required>
+                        <label>Create Password</label>
+                    </div>
+                    <div class="strength-meter"><div id="strengthBar"></div></div>
+                    <button type="submit" class="submit-btn signup-bg">Register</button>
+                </form>
+                <p class="switch-txt">Already a member? <span id="toLogin">Login</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
